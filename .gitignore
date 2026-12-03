@@ -1,0 +1,4 @@
+.lake/
+vendor/
+*.log
+.DS_Store
